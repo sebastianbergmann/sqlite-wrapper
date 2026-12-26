@@ -1,0 +1,13 @@
+CREATE TABLE test (
+  a TEXT    NOT NULL,
+  b INTEGER NOT NULL,
+  c REAL    NOT NULL
+) STRICT;
+
+CREATE TABLE parent (
+  id INTEGER PRIMARY KEY
+) STRICT;
+
+CREATE TABLE child (
+  parent_id INTEGER NOT NULL REFERENCES parent (id)
+) STRICT;
