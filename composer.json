@@ -1,0 +1,49 @@
+{
+    "name": "sebastian/sqlite-wrapper",
+    "description": "Wrapper around PHP's sqlite3 extension",
+    "type": "library",
+    "keywords": ["sqlite", "sqlite3"],
+    "homepage": "https://github.com/sebastianbergmann/sqlite-wrapper",
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Sebastian Bergmann",
+            "email": "sebastian@phpunit.de",
+            "role": "lead"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/sebastianbergmann/sqlite-wrapper/issues"
+    },
+    "require": {
+        "php": ">=8.6",
+        "ext-sqlite3": "*",
+        "sebastian/csv-parser": "^2.0.1"
+    },
+    "config": {
+        "platform": {
+            "php": "8.6.0"
+        },
+        "classmap-authoritative": true,
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "autoload": {
+        "classmap": [
+            "src/"
+        ]
+    },
+    "autoload-dev": {
+        "classmap": [
+            "tests/src/"
+        ]
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0-dev"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.5.6"
+    }
+}
